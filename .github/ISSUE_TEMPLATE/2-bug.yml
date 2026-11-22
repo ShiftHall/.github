@@ -1,0 +1,77 @@
+name: Bug
+description: Défaut constaté en test ou en production
+title: "[Bug] "
+labels: ["type: bug"]
+type: Bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pour une vulnérabilité, ne pas utiliser ce formulaire : voir `SECURITY.md`.
+
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Comportement attendu
+    validations:
+      required: true
+
+  - type: textarea
+    id: observe
+    attributes:
+      label: Comportement observé
+    validations:
+      required: true
+
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Étapes de reproduction
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: plateforme
+    attributes:
+      label: Plateforme
+      options:
+        - Web
+        - Desktop
+        - Mobile (Android)
+        - Mobile (iOS)
+        - Backend
+        - Passerelle
+        - Infrastructure
+        - Inconnue
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version client
+      description: Valeur de l'en-tête `X-Client-Version` si disponible.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Journaux ou captures
+      description: Coller les extraits utiles. Vérifier qu'ils ne contiennent aucun secret ni donnée personnelle.
+      render: shell
+
+  - type: dropdown
+    id: frequence
+    attributes:
+      label: Fréquence
+      options:
+        - Systématique
+        - Fréquent
+        - Occasionnel
+        - Une seule fois
+    validations:
+      required: true
