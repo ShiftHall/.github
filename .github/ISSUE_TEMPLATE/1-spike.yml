@@ -1,0 +1,64 @@
+name: Spike
+description: Expérience courte pour lever un risque technique
+title: "[Spike] "
+labels: ["type: spike"]
+type: Task
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Un spike répond à **une** question en temps limité. Le résultat est un
+        chiffre ou une décision, pas du code de production.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question à trancher
+      description: Une phrase, avec la décision attendue en sortie.
+      placeholder: "Ex. : Redis Pub/Sub tient-il 10 000 connexions avec un p95 < 200 ms ?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: hypothese
+    attributes:
+      label: Hypothèse
+      description: Ce que l'on pense avant de mesurer.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: timebox
+    attributes:
+      label: Timebox
+      description: Au-delà, on arrête et on décide avec ce que l'on a.
+      options:
+        - 0,5 jour
+        - 1 jour
+        - 2 jours
+      default: 1
+    validations:
+      required: true
+
+  - type: textarea
+    id: protocole
+    attributes:
+      label: Protocole de mesure
+      description: Outil, environnement, nombre d'échantillons, métrique retenue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Résultat
+      description: À remplir à la fin. Chiffres bruts, sans interprétation.
+
+  - type: checkboxes
+    id: sortie
+    attributes:
+      label: Sortie
+      options:
+        - label: Décision prise et documentée (ADR si structurante)
+        - label: Résultat partagé avec l'équipe
