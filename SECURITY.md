@@ -1,27 +1,25 @@
-# Politique de sécurité
+# Security Policy
 
-## Signaler une vulnérabilité
+## Reporting a vulnerability
 
-Utiliser le signalement privé : onglet **Security** du dépôt concerné, puis
-**Report a vulnerability**.
+Use private vulnerability reporting: open the **Security** tab of the affected
+repository, then click **Report a vulnerability**.
 
-Ne pas ouvrir d'issue publique pour une vulnérabilité, et ne pas joindre de
-détail d'exploitation dans un canal public.
+Do not open a public issue for a vulnerability, and do not share exploitation
+details in any public channel.
 
-## Délais
+## Response times
 
-- accusé de réception : 72 heures ;
-- première évaluation : 7 jours ;
-- correctif : selon la gravité, en coordination avec la personne qui a signalé.
+- acknowledgment: within 72 hours;
+- initial assessment: within 7 days;
+- fix: depends on severity, coordinated with the reporter.
 
-## Périmètre
+## Scope
 
-Sont concernés : les applications web, desktop et mobile, le backend, la
-passerelle temps réel, l'infrastructure et les contrats partagés.
+In scope: web, desktop and mobile applications, etc.
 
-## Bonnes pratiques attendues
+## Expected security practices
 
-- aucun secret dans le code ou dans l'historique Git ;
-- dépendances maintenues à jour ;
-- droits d'accès aux salons vérifiés côté serveur, jamais côté client seul ;
-- journaux sans donnée personnelle exploitable.
+- no secrets in the code or in the Git history;
+- dependencies kept up to date;
+- logs free of exploitable personal data.
