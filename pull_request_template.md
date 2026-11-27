@@ -17,7 +17,7 @@ An unchecked box is treated as an oversight.
 - [ ] Automated tests added or updated
 - [ ] Contract (OpenAPI / Protobuf), metrics, alerts and documentation up to date where needed
 - [ ] ADR written if structural decision
-- [ ] No secrets or personal data in the diff, no `Co-authored-by` trailers in the commits
+- [ ] No secrets or personal data in the diff.
 
 ## Review notes
 

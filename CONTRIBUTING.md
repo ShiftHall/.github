@@ -32,6 +32,4 @@ The scope corresponds to the repository's role (`backend`, `gateway`, `web`, `in
 ## Rules
 
 - No secrets, tokens, keys or `.env` files in the repository ;
-- no `Co-authored-by` trailers, automatic `Signed-off-by` trailers, or mentions 
-of a generation tool in commit messages ;
 - every structural decision results in an ADR (Architecture Decision Record).
