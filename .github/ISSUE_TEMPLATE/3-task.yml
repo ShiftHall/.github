@@ -1,0 +1,58 @@
+name: Task
+description: Work to be done that is neither a feature nor a fix
+title: "[Task] "
+type: Task
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        After creating the issue, add the matching `type: …` label
+        (`infra`, `test`, `docs`, `security`, `design`, `maintenance`).
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why this work is needed now.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included, and above all what is not.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Type of work
+      options:
+        - Infrastructure / CI
+        - Tests and measurements
+        - Documentation
+        - Security
+        - Design
+        - Maintenance and technical debt
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Blocking or blocked issues, other repositories involved.
