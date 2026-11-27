@@ -1,24 +1,27 @@
 # .github
 
-Dépôt communautaire de l'organisation **ShiftHall**.
+Community health repository for the **ShiftHall** organization.
 
-Il fournit automatiquement aux dépôts de l'organisation :
+It provides default community files to every repository in the organization:
 
-- le template de pull request ;
-- les formulaires d'issue (spike, bug, tâche) ;
-- les règles de contribution ;
-- la politique de sécurité.
+- the pull request template;
+- the issue forms (spike, bug, task);
+- the contribution guidelines;
+- the security policy.
 
-## Portée
+## How defaults work
 
-GitHub utilise ces fichiers pour tout dépôt qui n'a pas sa propre version.
-Un dépôt peut donc les remplacer en créant un fichier du même nom dans son
-propre dossier `.github/`.
+GitHub applies these files to any repository in the organization that does not
+have its own version. A repository can override any of them by adding a file
+with the same name in its own `.github/` folder.
 
-## Dépôt public
+## Public repository
 
-Ce dépôt est **public**. Il ne doit contenir :
+This repository is **public**, which GitHub requires for the defaults to apply
+across the organization. It must never contain:
 
-- aucun secret, token, clé ou identifiant ;
-- aucun détail d'architecture interne ;
-- aucune donnée personnelle.
+- secrets, tokens, keys or credentials;
+- internal architecture details;
+- personal data.
+
+Review every change to this repository with this in mind before merging.
