@@ -1,5 +1,5 @@
 name: Spike
-description: Expérience courte pour lever un risque technique
+description: Short experiment to reduce a technical risk
 title: "[Spike] "
 labels: ["type: spike"]
 type: Task
@@ -8,23 +8,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        Un spike répond à **une** question en temps limité. Le résultat est un
-        chiffre ou une décision, pas du code de production.
+        A spike answers **one** question within a limited time. The outcome is
+        a figure or a decision, not production code.
 
   - type: textarea
     id: question
     attributes:
-      label: Question à trancher
-      description: Une phrase, avec la décision attendue en sortie.
-      placeholder: "Ex. : Redis Pub/Sub tient-il 10 000 connexions avec un p95 < 200 ms ?"
+      label: Question to answer
+      description: One sentence, stating the decision expected as output.
+      placeholder: "E.g.: Can this component handle 10,000 concurrent requests with a p95 latency under 200 ms?"
     validations:
       required: true
 
   - type: textarea
-    id: hypothese
+    id: hypothesis
     attributes:
-      label: Hypothèse
-      description: Ce que l'on pense avant de mesurer.
+      label: Hypothesis
+      description: What we expect before measuring.
     validations:
       required: true
 
@@ -32,33 +32,33 @@ body:
     id: timebox
     attributes:
       label: Timebox
-      description: Au-delà, on arrête et on décide avec ce que l'on a.
+      description: Beyond this limit, stop and decide with what you have.
       options:
-        - 0,5 jour
-        - 1 jour
-        - 2 jours
+        - 0.5 day
+        - 1 day
+        - 2 days
       default: 1
     validations:
       required: true
 
   - type: textarea
-    id: protocole
+    id: protocol
     attributes:
-      label: Protocole de mesure
-      description: Outil, environnement, nombre d'échantillons, métrique retenue.
+      label: Measurement protocol
+      description: Tool, environment, number of samples, chosen metric.
     validations:
       required: true
 
   - type: textarea
-    id: resultat
+    id: result
     attributes:
-      label: Résultat
-      description: À remplir à la fin. Chiffres bruts, sans interprétation.
+      label: Result
+      description: To be filled in at the end. Raw figures, no interpretation.
 
   - type: checkboxes
-    id: sortie
+    id: outcome
     attributes:
-      label: Sortie
+      label: Outcome
       options:
-        - label: Décision prise et documentée (ADR si structurante)
-        - label: Résultat partagé avec l'équipe
+        - label: Decision made and documented (ADR if structural)
+        - label: Result shared with the team
