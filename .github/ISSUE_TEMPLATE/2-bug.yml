@@ -1,5 +1,5 @@
 name: Bug
-description: Défaut constaté en test ou en production
+description: Defect found in testing or in production
 title: "[Bug] "
 labels: ["type: bug"]
 type: Bug
@@ -8,26 +8,26 @@ body:
   - type: markdown
     attributes:
       value: |
-        Pour une vulnérabilité, ne pas utiliser ce formulaire : voir `SECURITY.md`.
+        For a vulnerability, do not use this form: see `SECURITY.md`.
 
   - type: textarea
-    id: attendu
+    id: expected
     attributes:
-      label: Comportement attendu
+      label: Expected behavior
     validations:
       required: true
 
   - type: textarea
-    id: observe
+    id: observed
     attributes:
-      label: Comportement observé
+      label: Observed behavior
     validations:
       required: true
 
   - type: textarea
-    id: etapes
+    id: steps
     attributes:
-      label: Étapes de reproduction
+      label: Steps to reproduce
       placeholder: |
         1.
         2.
@@ -36,42 +36,42 @@ body:
       required: true
 
   - type: dropdown
-    id: plateforme
+    id: platform
     attributes:
-      label: Plateforme
+      label: Platform
       options:
         - Web
         - Desktop
         - Mobile (Android)
         - Mobile (iOS)
         - Backend
-        - Passerelle
+        - Gateway
         - Infrastructure
-        - Inconnue
+        - Unknown
     validations:
       required: true
 
   - type: input
     id: version
     attributes:
-      label: Version client
-      description: Valeur de l'en-tête `X-Client-Version` si disponible.
+      label: Client version
+      description: Version number shown by the application, if available.
 
   - type: textarea
     id: logs
     attributes:
-      label: Journaux ou captures
-      description: Coller les extraits utiles. Vérifier qu'ils ne contiennent aucun secret ni donnée personnelle.
+      label: Logs or screenshots
+      description: Paste the relevant excerpts. Make sure they contain no secrets or personal data.
       render: shell
 
   - type: dropdown
-    id: frequence
+    id: frequency
     attributes:
-      label: Fréquence
+      label: Frequency
       options:
-        - Systématique
-        - Fréquent
-        - Occasionnel
-        - Une seule fois
+        - Always
+        - Frequent
+        - Occasional
+        - Once
     validations:
       required: true
