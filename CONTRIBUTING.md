@@ -1,37 +1,37 @@
-# Contribuer
+# Contribute
 
 ## Branches
 
-- `feat/<sujet>` : nouvelle fonctionnalité
-- `fix/<sujet>` : correctif
-- `chore/<sujet>` : outillage, dépendances, configuration
-- `docs/<sujet>` : documentation seule
+- `feat/<subject>` : new feature
+- `fix/<subject>` : bug fix
+- `chore/<subject>` : tools, dependencies, configuration
+- `docs/<subject>` : only documentation
 
-La branche `main` doit rester déployable en permanence.
+The `main` branch must always remain deployable.
 
 ## Commits
 
-Format : `type(scope): sujet`
+Format : `type(scope): subject`
 
-Types acceptés : `feat`, `fix`, `chore`, `docs`, `test`, `refactor`, `perf`,
+Accepted types : `feat`, `fix`, `chore`, `docs`, `test`, `refactor`, `perf`,
 `build`, `ci`.
 
-Le scope correspond au rôle du dépôt (`backend`, `gateway`, `web`, `infra`,
-`docs`, …). Un commit traite un seul sujet.
+The scope corresponds to the repository's role (`backend`, `gateway`, `web`, `infra`,
+`docs`, …). A commit addresses a single topic.
 
 ## Pull requests
 
-- une PR répond à une issue : la lier dans la description (`Closes #123`) ;
-- taille cible : moins de 400 lignes modifiées ;
-- la checklist du template de PR doit être remplie ;
-- une relecture est attendue avant fusion.
+- A PR addresses an issue: link it in the description (`Closes #123`) ;
+- Target size: fewer than 400 changed lines ;
+- the PR template checklist must be filled out ;
+- a review is expected before merging
 
-> Le plan GitHub actuel ne permet pas d'imposer la revue ni la CI côté serveur.
-> Ces règles relèvent donc de la discipline d'équipe.
+> The current GitHub plan does not allow enforcing review or CI server-side on private repositories.
+> These rules therefore come down to team discipline.
 
-## Règles
+## Rules
 
-- aucun secret, token, clé ou fichier `.env` dans le dépôt ;
-- aucun trailer `Co-authored-by`, `Signed-off-by` automatique ou mention d'un
-  outil de génération dans les messages de commit ;
-- toute décision structurante donne lieu à un ADR.
+- No secrets, tokens, keys or `.env` files in the repository ;
+- no `Co-authored-by` trailers, automatic `Signed-off-by` trailers, or mentions 
+of a generation tool in commit messages ;
+- every structural decision results in an ADR (Architecture Decision Record).
