@@ -22,7 +22,6 @@ The scope corresponds to the repository's role (`backend`, `gateway`, `web`, `in
 ## Pull requests
 
 - A PR addresses an issue: link it in the description (`Closes #123`) ;
-- Target size: fewer than 400 changed lines ;
 - the PR template checklist must be filled out ;
 - a review is expected before merging
 
